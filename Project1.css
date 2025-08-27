@@ -1,0 +1,77 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    font-size: large;
+}
+
+
+
+.all {
+    display: flex;
+    width: 1750px;
+    height: 750px;
+}
+
+.fen {
+    height: 750px;
+    width: 94px;
+    margin: 5px;
+    border-radius: 50px;
+    background-position: center;
+    background-size: cover;
+    box-shadow: 10px 10px 10px gray;
+}
+
+.fen1 {
+    height: 750px;
+    width: 1327px;
+    background-image: url("./Onmyoji/0.jpg");
+    /* animation: close 1.5s ease-in-out 0s 1 normal forwards;
+    animation-play-state: paused; */
+}
+
+
+.fen2 {
+    background-image: url("./Onmyoji/1.jpg");
+}
+
+.fen3 {
+    background-image: url("./Onmyoji/2.jpg");
+}
+
+.fen4 {
+    background-image: url("./Onmyoji/3.jpg");
+}
+
+.fen5 {
+    background-image: url("./Onmyoji/4.jpg");
+}
+
+@keyframes close {
+    from {
+        height: 750px;
+        width: 1327px;
+    }
+
+    to {
+        height: 750px;
+        width: 94px;
+    }
+}
+
+@keyframes open {
+    from {
+        height: 750px;
+        width: 94px;
+    }
+
+    to {
+        height: 750px;
+        width: 1327px;
+    }
+
+
+}

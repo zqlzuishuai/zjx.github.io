@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0"> -->
+    <title>Project1</title>
+    <link rel="stylesheet" href="Project1.css">
+</head>
+
+<body>
+    <div class="all">
+        <span class="fen fen1" id="fen1">
+        </span>
+        <span class="fen fen2" id="fen2">
+        </span>
+        <span class="fen fen3" id="fen3">
+        </span>
+        <span class="fen fen4" id="fen4">
+        </span>
+        <span class="fen fen5" id="fen5">
+        </span>
+    </div>
+
+    <script>
+        // const fen1 = document.getElementById('fen1');
+        // const fen2 = document.getElementById('fen2');
+        // const fen3 = document.getElementById('fen3');
+        // const fen4 = document.getElementById('fen4');
+        // const fen5 = document.getElementById('fen5');
+
+        var fenid = [document.getElementById('fen1')
+            , document.getElementById('fen2')
+            , document.getElementById('fen3')
+            , document.getElementById('fen4')
+            , document.getElementById('fen5')];
+
+        var openid = 0;
+        var idfinished=false;
+
+        fenid[0].addEventListener('click', function () {
+            if (openid != 0) {
+                fenid[openid].style.animation = 'close 1.5s ease-in-out 0s 1 normal forwards';
+                fenid[0].style.animation = 'open 1.5s ease-in-out 0s 1 normal forwards'
+            }
+            openid = 0;
+        });
+        fenid[1].addEventListener('click', function () {
+            if (openid != 1) {
+                fenid[openid].style.animation = 'close 1.5s ease-in-out 0s 1 normal forwards';
+                fenid[1].style.animation = 'open 1.5s ease-in-out 0s 1 normal forwards'
+            }
+            openid = 1;
+        });
+        fenid[2].addEventListener('click', function () {
+            if (openid != 2) {
+                fenid[openid].style.animation = 'close 1.5s ease-in-out 0s 1 normal forwards';
+                fenid[2].style.animation = 'open 1.5s ease-in-out 0s 1 normal forwards'
+            }
+            openid = 2;
+        });
+        fenid[3].addEventListener('click', function () {
+            if (openid != 3) {
+                fenid[openid].style.animation = 'close 1.5s ease-in-out 0s 1 normal forwards';
+                fenid[3].style.animation = 'open 1.5s ease-in-out 0s 1 normal forwards'
+            }
+            openid = 3;
+        });
+        fenid[4].addEventListener('click', function () {
+            if (openid != 4) {
+                fenid[openid].style.animation = 'close 1.5s ease-in-out 0s 1 normal forwards';
+                fenid[4].style.animation = 'open 1.5s ease-in-out 0s 1 normal forwards'
+            }
+            openid = 4;
+        });
+    </script>
+</body>
+
+</html>
